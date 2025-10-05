@@ -16,3 +16,5 @@ Attack!
 
 line for feature 1
 
+another line for the feature 2
+
